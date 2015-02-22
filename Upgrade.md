@@ -1,0 +1,6 @@
+##Upgrade
+
+***
+
+To upgrade run the upgrade.php script that comes with OBBLM.
+The script will tell you what you need to do.
