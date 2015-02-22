@@ -1,0 +1,4 @@
+###Writing Modules
+
+***
+You may want to refer to the example module "modules/example/class_module_example.php" and the modules header file "modules/modsheader.php".
