@@ -105,8 +105,8 @@ At your team page you will be presented with your team roster. To view player de
 
 As a league commissioner you have extended privileges and may undo certain team actions (buying players, team goods etc.), which are otherwise not allowed by the owning coach due to security/cheating reasons.
 League commissioners may also give players extra skills, SPP and value:
-*Extra value — Adding an extra value to a player makes the effective value of the player become Value = Real value + Δextra, where the added extra value, Δextra, can be both positive and negative.
-*Extra SPP — Same principle as for extra value.
-*Extra skills — Awards players a skill without it counting towards the player value. If you want it to count towards the player value add an extra value to the player which matches the skill.
+* Extra value — Adding an extra value to a player makes the effective value of the player become Value = Real value + Δextra, where the added extra value, Δextra, can be both positive and negative.
+* Extra SPP — Same principle as for extra value.
+* Extra skills — Awards players a skill without it counting towards the player value. If you want it to count towards the player value add an extra value to the player which matches the skill.
 
 Note: Extra skills do not include characteristic increases (MA, ST, AG, AV), only proper skills. If you wish to award a characteristic increase in the same sense as extra skills, you should give the player enough extra SPP to pick it and then add a negative extra value to compensate for its added value to the player. Of course this work around has the problem that it blows up the player's normal SPP progression, but it's the only way at the moment.
